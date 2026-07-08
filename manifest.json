@@ -1,0 +1,12 @@
+{
+  "name": "Zarif's Class Routine",
+  "short_name": "Routine",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#6d5bff",
+  "theme_color": "#6d5bff",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

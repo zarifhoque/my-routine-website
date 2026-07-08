@@ -1,65 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zarif's Class Routine</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Zarif's Class Routine</title>
+<meta name="theme-color" content="#6d5bff">
+<meta name="description" content="Weekly class routine">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="container">
-    <h1>?? My Class Routine</h1>
+<div class="bg"></div>
 
-    <div class="day">
-        <h2>Monday</h2>
-        <ul>
-            <li>1:30 PM - 2:50 PM - CSE241</li>
-            <li>3:00 PM - 4:20 PM - CSE381</li>
-            <li>4:30 PM - 5:50 PM - CSE241</li>
-        </ul>
-    </div>
+<header>
+  <h1>My Routine</h1>
+  <button id="themeBtn" class="iconBtn" aria-label="Toggle dark mode">🌙</button>
+</header>
 
-    <div class="day">
-        <h2>Tuesday</h2>
-        <ul>
-            <li>4:30 PM - 6:30 PM - CSE242 Lab</li>
-        </ul>
-    </div>
+<div id="nextCard" class="nextCard"></div>
 
-    <div class="day">
-        <h2>Wednesday</h2>
-        <ul>
-            <li>1:30 PM - 2:50 PM - CSE241</li>
-            <li>3:00 PM - 4:20 PM - CSE381</li>
-            <li>4:30 PM - 5:50 PM - CSE241</li>
-        </ul>
-    </div>
+<nav id="dayNav" class="dayNav"></nav>
 
-    <div class="day">
-        <h2>Thursday</h2>
-        <ul>
-            <li>1:30 PM - 3:30 PM - CSE382 Lab</li>
-            <li>4:30 PM - 6:30 PM - CSE242 Lab</li>
-        </ul>
-    </div>
+<main id="schedule" class="schedule"></main>
 
-    <div class="day">
-        <h2>Friday</h2>
-        <p>No Classes ??</p>
-    </div>
+<p id="offlineNote" class="offlineNote">📡 You're offline — showing saved routine.</p>
 
-    <div class="day">
-        <h2>Saturday</h2>
-        <p>No Classes ??</p>
-    </div>
-
-    <div class="day">
-        <h2>Sunday</h2>
-        <p>No Classes ??</p>
-    </div>
-
-</div>
-
+<script src="script.js"></script>
 </body>
 </html>
